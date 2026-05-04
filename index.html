@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bimbel Cerdas Indonesia - Bimbingan Belajar SD, SMP, SMA Terbaik</title>
+    <meta name="description" content="Bimbel Cerdas Indonesia - Lembaga bimbingan belajar terbaik untuk SD, SMP, dan SMA dengan metode pembelajaran interaktif dan guru-guru berkualitas.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: { 50: '#e6f0ff', 100: '#b3d1ff', 200: '#80b3ff', 300: '#4d94ff', 400: '#1a75ff', 500: '#0052cc', 600: '#003d99', 700: '#0a2647', 800: '#071a30', 900: '#040d18' },
+                        accent: { 400: '#fbbf24', 500: '#f59e0b', 600: '#d97706' },
+                        whatsapp: '#25D366'
+                    },
+                    fontFamily: { poppins: ['Poppins', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-poppins bg-slate-50 overflow-x-hidden">
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-transparent">
+        <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-12">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-2">
+                    <div class="w-12 h-12 bg-gradient-to-br from-primary-600 to-primary-700 rounded-xl flex items-center justify-center shadow-lg">
+                        <i class="fas fa-graduation-cap text-white text-xl"></i>
+                    </div>
+                    <span class="text-xl font-bold text-white">Bimbel<span class="text-accent-400">Cerdas</span></span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#hero" class="nav-link text-white/90 hover:text-accent-400 transition font-medium">Beranda</a>
+                    <a href="#about" class="nav-link text-white/90 hover:text-accent-400 transition font-medium">Tentang</a>
+                    <a href="#programs" class="nav-link text-white/90 hover:text-accent-400 transition font-medium">Program</a>
+                    <a href="#advantages" class="nav-link text-white/90 hover:text-accent-400 transition font-medium">Keunggulan</a>
+                    <a href="#testimonials" class="nav-link text-white/90 hover:text-accent-400 transition font-medium">Testimoni</a>
+                    <a href="#teachers" class="nav-link text-white/90 hover:text-accent-400 transition font-medium">Guru</a>
+                </div>
+                <a href="https://wa.me/6281234567890" target="_blank" class="hidden md:flex items-center space-x-2 bg-whatsapp hover:bg-green-600 text-white px-5 py-2.5 rounded-full font-semibold transition transform hover:scale-105 shadow-lg">
+                    <i class="fab fa-whatsapp text-lg"></i>
+                    <span>Hubungi Kami</span>
+                </a>
+                <button id="mobile-menu-btn" class="md:hidden text-white text-2xl"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-primary-700/95 backdrop-blur-lg">
+            <div class="px-4 py-4 space-y-3">
+                <a href="#hero" class="block text-white/90 hover:text-accent-400 py-2 font-medium">Beranda</a>
+                <a href="#about" class="block text-white/90 hover:text-accent-400 py-2 font-medium">Tentang</a>
+                <a href="#programs" class="block text-white/90 hover:text-accent-400 py-2 font-medium">Program</a>
+                <a href="#advantages" class="block text-white/90 hover:text-accent-400 py-2 font-medium">Keunggulan</a>
+                <a href="#testimonials" class="block text-white/90 hover:text-accent-400 py-2 font-medium">Testimoni</a>
+                <a href="#teachers" class="block text-white/90 hover:text-accent-400 py-2 font-medium">Guru</a>
+                <a href="https://wa.me/6281234567890" target="_blank" class="flex items-center justify-center space-x-2 bg-whatsapp text-white px-5 py-3 rounded-full font-semibold mt-4">
+                    <i class="fab fa-whatsapp text-lg"></i><span>Hubungi Kami</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative min-h-screen flex items-center bg-gradient-to-br from-primary-700 via-primary-600 to-primary-800 overflow-hidden">
+        <div class="absolute inset-0 overflow-hidden">
+            <div class="hero-shape absolute -top-40 -right-40 w-96 h-96 bg-accent-400/20 rounded-full blur-3xl"></div>
+            <div class="hero-shape absolute top-1/2 -left-20 w-72 h-72 bg-primary-400/30 rounded-full blur-2xl"></div>
+            <div class="hero-shape absolute bottom-20 right-1/4 w-64 h-64 bg-accent-500/20 rounded-full blur-2xl"></div>
+            <div class="floating-icons absolute top-40 right-20 text-white/10 text-5xl" style="animation-delay: 1s"><i class="fas fa-calculator"></i></div>
+            <div class="floating-icons absolute bottom-40 left-20 text-white/10 text-4xl" style="animation-delay: 2s"><i class="fas fa-flask"></i></div>
+            <div class="floating-icons absolute bottom-20 right-40 text-white/10 text-5xl" style="animation-delay: 0.5s"><i class="fas fa-atom"></i></div>
+        </div>
+        <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-12 py-16 lg:py-20 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+                <div class="text-center lg:text-left">
+                    <div class="inline-flex items-center space-x-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full mb-6 animate-fade-in">
+                        <span class="w-2 h-2 bg-accent-400 rounded-full animate-pulse"></span>
+                        <span class="text-white/90 text-sm font-medium">Pendaftaran Dibuka!</span>
+                    </div>
+                    <h1 class="text-4xl md:text-5xl lg:text-5xl font-extrabold text-white leading-tight mb-4 animate-slide-up">
+                        Raih Prestasi <span class="text-accent-400">Gemilang</span> Bersama Kami
+                    </h1>
+                    <p class="text-lg md:text-xl text-white/80 mb-6 animate-slide-up" style="animation-delay: 0.2s">
+                        Bimbingan belajar terbaik untuk SD, SMP, dan SMA dengan metode pembelajaran interaktif dan guru-guru berpengalaman yang siap membimbing menuju kesuksesan.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start animate-slide-up" style="animation-delay: 0.4s">
+                        <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20mendaftar%20bimbel" target="_blank" class="group flex items-center justify-center space-x-3 bg-whatsapp hover:bg-green-600 text-white px-8 py-4 rounded-full font-bold text-lg transition transform hover:scale-105 shadow-xl hover:shadow-2xl">
+                            <i class="fab fa-whatsapp text-2xl group-hover:animate-bounce"></i>
+                            <span>Daftar Sekarang</span>
+                        </a>
+                        <a href="#programs" class="flex items-center justify-center space-x-2 bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white px-8 py-4 rounded-full font-semibold text-lg transition border border-white/30">
+                            <span>Lihat Program</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="grid grid-cols-3 gap-6 mt-12 animate-fade-in" style="animation-delay: 0.6s">
+                        <div class="text-center"><div class="text-3xl md:text-4xl font-bold text-accent-400 counter" data-target="500">0</div><div class="text-white/70 text-sm">Siswa Aktif</div></div>
+                        <div class="text-center"><div class="text-3xl md:text-4xl font-bold text-accent-400 counter" data-target="95">0</div><div class="text-white/70 text-sm">% Lulus PTN</div></div>
+                        <div class="text-center"><div class="text-3xl md:text-4xl font-bold text-accent-400 counter" data-target="15">0</div><div class="text-white/70 text-sm">Tahun Pengalaman</div></div>
+                    </div>
+                </div>
+                <div class="relative hidden lg:block animate-float">
+                    <div class="relative w-full h-[450px] rounded-[40px] overflow-hidden border border-white/20 shadow-2xl">
+                        <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=600&h=400&fit=crop&q=80" alt="Siswa belajar bersama di kelas" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-primary-700/60 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-6 left-6 right-6 text-white">
+                            <h3 class="text-2xl font-bold mb-1">Belajar Lebih Cerdas</h3>
+                            <p class="text-white/80 text-sm">Metode pembelajaran yang efektif dan menyenangkan</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce"><a href="#about" class="text-white/50 hover:text-white transition"><i class="fas fa-chevron-down text-2xl"></i></a></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-primary-100 rounded-full -translate-y-1/2 translate-x-1/2 blur-3xl"></div>
+        <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-12 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="relative">
+                    <div class="relative z-10 rounded-3xl overflow-hidden shadow-2xl">
+                        <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?w=600&h=400&fit=crop&q=80" alt="Suasana belajar di Bimbel Cerdas Indonesia" class="w-full aspect-video object-cover">
+                    </div>
+                    <div class="absolute -bottom-6 -right-6 w-48 h-48 bg-accent-400 rounded-2xl -z-10"></div>
+                    <div class="absolute -top-6 -left-6 w-32 h-32 bg-primary-200 rounded-2xl -z-10"></div>
+                </div>
+                <div>
+                    <div class="inline-flex items-center space-x-2 bg-primary-100 px-4 py-2 rounded-full mb-4">
+                        <i class="fas fa-info-circle text-primary-600"></i>
+                        <span class="text-primary-700 font-semibold text-sm">Tentang Kami</span>
+                    </div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-primary-700 mb-6">Mencetak Generasi <span class="text-accent-500">Berprestasi</span> Sejak 2010</h2>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Bimbel Cerdas Indonesia adalah lembaga bimbingan belajar yang berdedikasi untuk membantu siswa SD, SMP, dan SMA mencapai prestasi akademik terbaik mereka. Dengan pengalaman lebih dari 15 tahun, kami telah meluluskan ribuan siswa ke perguruan tinggi negeri impian mereka.
+                    </p>
+                    <p class="text-gray-600 mb-8 leading-relaxed">
+                        Metode pembelajaran kami menggabungkan pendekatan personal, teknologi modern, dan kurikulum yang selalu diperbarui sesuai dengan standar pendidikan nasional.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4 mb-8">
+                        <div class="flex items-center space-x-3 p-4 bg-slate-50 rounded-xl"><div class="w-10 h-10 bg-primary-100 rounded-lg flex items-center justify-center"><i class="fas fa-check text-primary-600"></i></div><span class="text-gray-700 font-medium">Kurikulum Terbaru</span></div>
+                        <div class="flex items-center space-x-3 p-4 bg-slate-50 rounded-xl"><div class="w-10 h-10 bg-primary-100 rounded-lg flex items-center justify-center"><i class="fas fa-check text-primary-600"></i></div><span class="text-gray-700 font-medium">Kelas Kecil</span></div>
+                        <div class="flex items-center space-x-3 p-4 bg-slate-50 rounded-xl"><div class="w-10 h-10 bg-primary-100 rounded-lg flex items-center justify-center"><i class="fas fa-check text-primary-600"></i></div><span class="text-gray-700 font-medium">Tryout Berkala</span></div>
+                        <div class="flex items-center space-x-3 p-4 bg-slate-50 rounded-xl"><div class="w-10 h-10 bg-primary-100 rounded-lg flex items-center justify-center"><i class="fas fa-check text-primary-600"></i></div><span class="text-gray-700 font-medium">Konsultasi Gratis</span></div>
+                    </div>
+                    <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20bertanya%20tentang%20bimbel" target="_blank" class="inline-flex items-center space-x-2 bg-primary-700 hover:bg-primary-800 text-white px-6 py-3 rounded-full font-semibold transition transform hover:scale-105 shadow-lg">
+                        <span>Pelajari Lebih Lanjut</span><i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programs" class="py-24 bg-gradient-to-b from-slate-50 to-white relative">
+        <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-12">
+            <div class="text-center mb-16">
+                <div class="inline-flex items-center space-x-2 bg-primary-100 px-4 py-2 rounded-full mb-4">
+                    <i class="fas fa-book-open text-primary-600"></i>
+                    <span class="text-primary-700 font-semibold text-sm">Program Bimbel</span>
+                </div>
+                <h2 class="text-3xl md:text-4xl font-bold text-primary-700 mb-4">Program Belajar <span class="text-accent-500">Unggulan</span></h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Pilih program bimbingan belajar yang sesuai dengan jenjang pendidikan dan kebutuhan belajar Anda</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- SD Program -->
+                <div class="group relative bg-white rounded-3xl p-8 shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border border-slate-100 overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-blue-400/20 to-cyan-400/20 rounded-full -translate-y-1/2 translate-x-1/2"></div>
+                    <div class="relative z-10">
+                        <div class="w-20 h-20 bg-gradient-to-br from-blue-400 to-cyan-500 rounded-2xl flex items-center justify-center mb-6 shadow-lg group-hover:scale-110 transition">
+                            <i class="fas fa-child text-white text-3xl"></i>
+                        </div>
+                        <span class="inline-block bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm font-semibold mb-4">SD Kelas 1-6</span>
+                        <h3 class="text-2xl font-bold text-primary-700 mb-4">Program SD</h3>
+                        <p class="text-gray-600 mb-6">Membangun fondasi akademik yang kuat dengan metode belajar menyenangkan dan interaktif.</p>
+                        <ul class="space-y-3 mb-6">
+                            <li class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span class="text-gray-600">Matematika & IPA dasar</span></li>
+                            <li class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span class="text-gray-600">Bahasa Indonesia & Inggris</span></li>
+                            <li class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span class="text-gray-600">Bimbingan PR & Tugas</span></li>
+                            <li class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span class="text-gray-600">Persiapan Ujian Sekolah</span></li>
+                        </ul>
+                        <!-- Jadwal Bimbel SD -->
+                        <div class="bg-gradient-to-r from-blue-50 to-cyan-50 rounded-xl p-4 mb-6 border border-blue-100">
+                            <div class="flex items-center space-x-2 mb-3">
+                                <i class="fas fa-calendar-alt text-blue-500"></i>
+                                <span class="text-sm font-bold text-primary-700">Jadwal Bimbel</span>
+                            </div>
+                            <div class="space-y-2">
+                                <div class="flex items-center justify-between text-sm">
+                                    <div class="flex items-center space-x-2">
+                                        <i class="fas fa-clock text-blue-400 text-xs"></i>
+                                        <span class="text-gray-600">Senin, Rabu, Jumat</span>
+                                    </div>
+                                    <span class="font-semibold text-primary-700">14.00 - 16.00</span>
+                                </div>
+                                <div class="flex items-center justify-between text-sm">
+                                    <div class="flex items-center space-x-2">
+                                        <i class="fas fa-clock text-blue-400 text-xs"></i>
+                                        <span class="text-gray-600">Sabtu</span>
+                                    </div>
+                                    <span class="font-semibold text-primary-700">09.00 - 11.00</span>
+                                </div>
+                                <div class="text-xs text-gray-400 mt-1 flex items-center space-x-1">
+                                    <i class="fas fa-info-circle"></i>
+                                    <span>3-4 sesi per minggu • 2 jam/sesi</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div><span class="text-gray-400 text-sm">Mulai dari</span><div class="text-2xl font-bold text-primary-700">Rp 350.000<span class="text-sm text-gray-400">/bulan</span></div></div>
+                            <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20mendaftar%20program%20SD" target="_blank" class="w-12 h-12 bg-whatsapp hover:bg-green-600 rounded-full flex items-center justify-center text-white transition transform hover:scale-110"><i class="fab fa-whatsapp text-xl"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- SMP Program -->
+                <div class="group relative bg-gradient-to-br from-primary-700 to-primary-800 rounded-3xl p-8 shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 overflow-hidden">
+                    <div class="absolute top-4 right-4 bg-accent-400 text-primary-800 px-3 py-1 rounded-full text-xs font-bold">POPULER</div>
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-white/10 rounded-full -translate-y-1/2 translate-x-1/2"></div>
+                    <div class="absolute bottom-0 left-0 w-24 h-24 bg-accent-400/20 rounded-full translate-y-1/2 -translate-x-1/2"></div>
+                    <div class="relative z-10">
+                        <div class="w-20 h-20 bg-gradient-to-br from-accent-400 to-accent-500 rounded-2xl flex items-center justify-center mb-6 shadow-lg group-hover:scale-110 transition">
+                            <i class="fas fa-user-graduate text-primary-700 text-3xl"></i>
+                        </div>
+                        <span class="inline-block bg-white/20 text-white px-3 py-1 rounded-full text-sm font-semibold mb-4">SMP Kelas 7-9</span>
+                        <h3 class="text-2xl font-bold text-white mb-4">Program SMP</h3>
+                        <p class="text-white/80 mb-6">Persiapan komprehensif untuk ujian nasional dan masuk SMA favorit impian.</p>
+                        <ul class="space-y-3 mb-6">
+                            <li class="flex items-center space-x-3"><i class="fas fa-check-circle text-accent-400"></i><span class="text-white/90">Semua mata pelajaran UN</span></li>
+                            <li class="flex items-center space-x-3"><i class="fas fa-check-circle text-accent-400"></i><span class="text-white/90">Tryout berkala</span></li>
+                            <li class="flex items-center space-x-3"><i class="fas fa-check-circle text-accent-400"></i><span class="text-white/90">Bimbingan masuk SMA favorit</span></li>
+                            <li class="flex items-center space-x-3"><i class="fas fa-check-circle text-accent-400"></i><span class="text-white/90">Konseling akademik</span></li>
+                        </ul>
+                        <!-- Jadwal Bimbel SMP -->
+                        <div class="bg-white/10 backdrop-blur-sm rounded-xl p-4 mb-6 border border-white/20">
+                            <div class="flex items-center space-x-2 mb-3">
+                                <i class="fas fa-calendar-alt text-accent-400"></i>
+                                <span class="text-sm font-bold text-white">Jadwal Bimbel</span>
+                            </div>
+                            <div class="space-y-2">
+                                <div class="flex items-center justify-between text-sm">
+                                    <div class="flex items-center space-x-2">
+                                        <i class="fas fa-clock text-accent-400/70 text-xs"></i>
+                                        <span class="text-white/80">Selasa & Kamis</span>
+                                    </div>
+                                    <span class="font-semibold text-accent-400">15.00 - 17.30</span>
+                                </div>
+                                <div class="flex items-center justify-between text-sm">
+                                    <div class="flex items-center space-x-2">
+                                        <i class="fas fa-clock text-accent-400/70 text-xs"></i>
+                                        <span class="text-white/80">Rabu & Sabtu</span>
+                                    </div>
+                                    <span class="font-semibold text-accent-400">13.00 - 15.30</span>
+                                </div>
+                                <div class="text-xs text-white/50 mt-1 flex items-center space-x-1">
+                                    <i class="fas fa-info-circle"></i>
+                                    <span>4 sesi per minggu • 2.5 jam/sesi</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div><span class="text-white/60 text-sm">Mulai dari</span><div class="text-2xl font-bold text-white">Rp 450.000<span class="text-sm text-white/60">/bulan</span></div></div>
+                            <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20mendaftar%20program%20SMP" target="_blank" class="w-12 h-12 bg-whatsapp hover:bg-green-600 rounded-full flex items-center justify-center text-white transition transform hover:scale-110"><i class="fab fa-whatsapp text-xl"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- SMA Program -->
+                <div class="group relative bg-white rounded-3xl p-8 shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border border-slate-100 overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-purple-400/20 to-pink-400/20 rounded-full -translate-y-1/2 translate-x-1/2"></div>
+                    <div class="relative z-10">
+                        <div class="w-20 h-20 bg-gradient-to-br from-purple-500 to-pink-500 rounded-2xl flex items-center justify-center mb-6 shadow-lg group-hover:scale-110 transition">
+                            <i class="fas fa-university text-white text-3xl"></i>
+                        </div>
+                        <span class="inline-block bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm font-semibold mb-4">SMA Kelas 10-12</span>
+                        <h3 class="text-2xl font-bold text-primary-700 mb-4">Program SMA</h3>
+                        <p class="text-gray-600 mb-6">Persiapan intensif UTBK-SNBT dan ujian mandiri PTN favorit se-Indonesia.</p>
+                        <ul class="space-y-3 mb-6">
+                            <li class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span class="text-gray-600">Persiapan UTBK-SNBT</span></li>
+                            <li class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span class="text-gray-600">Ujian Mandiri PTN</span></li>
+                            <li class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span class="text-gray-600">TPS & TKA lengkap</span></li>
+                            <li class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span class="text-gray-600">Simulasi CBT</span></li>
+                        </ul>
+                        <!-- Jadwal Bimbel SMA -->
+                        <div class="bg-gradient-to-r from-purple-50 to-pink-50 rounded-xl p-4 mb-6 border border-purple-100">
+                            <div class="flex items-center space-x-2 mb-3">
+                                <i class="fas fa-calendar-alt text-purple-500"></i>
+                                <span class="text-sm font-bold text-primary-700">Jadwal Bimbel</span>
+                            </div>
+                            <div class="space-y-2">
+                                <div class="flex items-center justify-between text-sm">
+                                    <div class="flex items-center space-x-2">
+                                        <i class="fas fa-clock text-purple-400 text-xs"></i>
+                                        <span class="text-gray-600">Senin - Jumat</span>
+                                    </div>
+                                    <span class="font-semibold text-primary-700">15.30 - 18.00</span>
+                                </div>
+                                <div class="flex items-center justify-between text-sm">
+                                    <div class="flex items-center space-x-2">
+                                        <i class="fas fa-clock text-purple-400 text-xs"></i>
+                                        <span class="text-gray-600">Sabtu (Intensif)</span>
+                                    </div>
+                                    <span class="font-semibold text-primary-700">08.00 - 12.00</span>
+                                </div>
+                                <div class="text-xs text-gray-400 mt-1 flex items-center space-x-1">
+                                    <i class="fas fa-info-circle"></i>
+                                    <span>5-6 sesi per minggu • 2.5-4 jam/sesi</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div><span class="text-gray-400 text-sm">Mulai dari</span><div class="text-2xl font-bold text-primary-700">Rp 550.000<span class="text-sm text-gray-400">/bulan</span></div></div>
+                            <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20mendaftar%20program%20SMA" target="_blank" class="w-12 h-12 bg-whatsapp hover:bg-green-600 rounded-full flex items-center justify-center text-white transition transform hover:scale-110"><i class="fab fa-whatsapp text-xl"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advantages Section -->
+    <section id="advantages" class="py-24 bg-primary-700 relative overflow-hidden">
+        <div class="absolute inset-0"><div class="absolute top-0 left-0 w-full h-full bg-[url('data:image/svg+xml,%3Csvg width=\"60\" height=\"60\" viewBox=\"0 0 60 60\" xmlns=\"http://www.w3.org/2000/svg\"%3E%3Cg fill=\"none\" fill-rule=\"evenodd\"%3E%3Cg fill=\"%23ffffff\" fill-opacity=\"0.05\"%3E%3Cpath d=\"M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z\"/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')]"></div></div>
+        <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-12 relative z-10">
+            <div class="text-center mb-16">
+                <div class="inline-flex items-center space-x-2 bg-white/10 px-4 py-2 rounded-full mb-4"><i class="fas fa-star text-accent-400"></i><span class="text-white font-semibold text-sm">Keunggulan Kami</span></div>
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Mengapa Memilih <span class="text-accent-400">Bimbel Cerdas?</span></h2>
+                <p class="text-white/70 max-w-2xl mx-auto">Kami berkomitmen memberikan pengalaman belajar terbaik dengan berbagai keunggulan yang tidak akan Anda temukan di tempat lain</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="group bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/10 hover:bg-white/20 transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-gradient-to-br from-accent-400 to-accent-500 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition shadow-lg"><i class="fas fa-chalkboard-teacher text-primary-700 text-2xl"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-2">Guru Berpengalaman</h3>
+                    <p class="text-white/70">Pengajar lulusan PTN terbaik dengan pengalaman mengajar lebih dari 5 tahun</p>
+                </div>
+                <div class="group bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/10 hover:bg-white/20 transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-gradient-to-br from-blue-400 to-cyan-500 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition shadow-lg"><i class="fas fa-users text-white text-2xl"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-2">Kelas Kecil</h3>
+                    <p class="text-white/70">Maksimal 10 siswa per kelas untuk perhatian lebih personal dan fokus</p>
+                </div>
+                <div class="group bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/10 hover:bg-white/20 transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-gradient-to-br from-green-400 to-emerald-500 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition shadow-lg"><i class="fas fa-laptop text-white text-2xl"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-2">E-Learning Modern</h3>
+                    <p class="text-white/70">Platform belajar online dengan materi video, quiz, dan latihan soal</p>
+                </div>
+                <div class="group bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/10 hover:bg-white/20 transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-gradient-to-br from-purple-400 to-pink-500 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition shadow-lg"><i class="fas fa-clock text-white text-2xl"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-2">Jadwal Fleksibel</h3>
+                    <p class="text-white/70">Pilih jadwal yang sesuai dengan aktivitas sekolah dan kegiatan lainnya</p>
+                </div>
+                <div class="group bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/10 hover:bg-white/20 transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-gradient-to-br from-red-400 to-orange-500 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition shadow-lg"><i class="fas fa-file-alt text-white text-2xl"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-2">Tryout Berkala</h3>
+                    <p class="text-white/70">Evaluasi rutin dengan soal-soal berkualitas standar ujian nasional</p>
+                </div>
+                <div class="group bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/10 hover:bg-white/20 transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-gradient-to-br from-yellow-400 to-amber-500 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition shadow-lg"><i class="fas fa-trophy text-white text-2xl"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-2">Garansi Nilai</h3>
+                    <p class="text-white/70">Jaminan peningkatan nilai atau uang kembali 100%</p>
+                </div>
+                <div class="group bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/10 hover:bg-white/20 transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-gradient-to-br from-indigo-400 to-violet-500 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition shadow-lg"><i class="fas fa-headset text-white text-2xl"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-2">Konsultasi 24/7</h3>
+                    <p class="text-white/70">Tanya jawab langsung via WhatsApp kapanpun dibutuhkan</p>
+                </div>
+                <div class="group bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/10 hover:bg-white/20 transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-gradient-to-br from-teal-400 to-cyan-500 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition shadow-lg"><i class="fas fa-map-marker-alt text-white text-2xl"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-2">Lokasi Strategis</h3>
+                    <p class="text-white/70">Mudah dijangkau dengan transportasi umum dan tersedia parkir luas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-24 bg-gradient-to-b from-white to-slate-50 relative overflow-hidden">
+        <div class="absolute top-20 left-10 w-64 h-64 bg-primary-100/50 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-20 right-10 w-72 h-72 bg-accent-200/50 rounded-full blur-3xl"></div>
+        <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-12 relative z-10">
+            <div class="text-center mb-16">
+                <div class="inline-flex items-center space-x-2 bg-primary-100 px-4 py-2 rounded-full mb-4"><i class="fas fa-quote-left text-primary-600"></i><span class="text-primary-700 font-semibold text-sm">Testimoni</span></div>
+                <h2 class="text-3xl md:text-4xl font-bold text-primary-700 mb-4">Apa Kata <span class="text-accent-500">Mereka?</span></h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Dengarkan pengalaman langsung dari para siswa dan orang tua yang telah merasakan manfaat bimbel kami</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl p-8 shadow-xl hover:shadow-2xl transition relative">
+                    <div class="absolute -top-4 left-8 w-8 h-8 bg-accent-400 rounded-full flex items-center justify-center"><i class="fas fa-quote-left text-primary-700 text-sm"></i></div>
+                    <div class="flex items-center space-x-1 mb-4"><i class="fas fa-star text-accent-400"></i><i class="fas fa-star text-accent-400"></i><i class="fas fa-star text-accent-400"></i><i class="fas fa-star text-accent-400"></i><i class="fas fa-star text-accent-400"></i></div>
+                    <p class="text-gray-600 mb-6 italic">"Berkat bimbingan dari Bimbel Cerdas, anak saya berhasil masuk SMP Negeri favorit. Guru-gurunya sabar dan metode mengajarnya sangat mudah dipahami."</p>
+                    <div class="flex items-center space-x-4"><div class="w-14 h-14 bg-gradient-to-br from-blue-400 to-cyan-500 rounded-full flex items-center justify-center text-white font-bold text-lg">SA</div><div><h4 class="font-bold text-primary-700">Ibu Sarah Amelia</h4><p class="text-gray-500 text-sm">Orang Tua Siswa SD</p></div></div>
+                </div>
+                <div class="bg-white rounded-2xl p-8 shadow-xl hover:shadow-2xl transition relative">
+                    <div class="absolute -top-4 left-8 w-8 h-8 bg-accent-400 rounded-full flex items-center justify-center"><i class="fas fa-quote-left text-primary-700 text-sm"></i></div>
+                    <div class="flex items-center space-x-1 mb-4"><i class="fas fa-star text-accent-400"></i><i class="fas fa-star text-accent-400"></i><i class="fas fa-star text-accent-400"></i><i class="fas fa-star text-accent-400"></i><i class="fas fa-star text-accent-400"></i></div>
+                    <p class="text-gray-600 mb-6 italic">"Saya diterima di SMAN 3 berkat persiapan intensif dari bimbel ini. Tryout rutinnya sangat membantu saya terbiasa dengan soal-soal ujian."</p>
+                    <div class="flex items-center space-x-4"><div class="w-14 h-14 bg-gradient-to-br from-purple-400 to-pink-500 rounded-full flex items-center justify-center text-white font-bold text-lg">RA</div><div><h4 class="font-bold text-primary-700">Rizky Aditya</h4><p class="text-gray-500 text-sm">Alumni SMP - Kini di SMAN 3</p></div></div>
+                </div>
+                <div class="bg-white rounded-2xl p-8 shadow-xl hover:shadow-2xl transition relative">
+                    <div class="absolute -top-4 left-8 w-8 h-8 bg-accent-400 rounded-full flex items-center justify-center"><i class="fas fa-quote-left text-primary-700 text-sm"></i></div>
+                    <div class="flex items-center space-x-1 mb-4"><i class="fas fa-star text-accent-400"></i><i class="fas fa-star text-accent-400"></i><i class="fas fa-star text-accent-400"></i><i class="fas fa-star text-accent-400"></i><i class="fas fa-star text-accent-400"></i></div>
+                    <p class="text-gray-600 mb-6 italic">"Alhamdulillah diterima di Teknik Informatika ITB lewat SNBT! Materi TPS dan TKA-nya lengkap banget, plus mentornya selalu support 24 jam."</p>
+                    <div class="flex items-center space-x-4"><div class="w-14 h-14 bg-gradient-to-br from-green-400 to-emerald-500 rounded-full flex items-center justify-center text-white font-bold text-lg">DN</div><div><h4 class="font-bold text-primary-700">Dinda Nuraini</h4><p class="text-gray-500 text-sm">Alumni SMA - Kini di ITB</p></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Teachers Section -->
+    <section id="teachers" class="py-24 bg-white relative">
+        <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-12">
+            <div class="text-center mb-16">
+                <div class="inline-flex items-center space-x-2 bg-primary-100 px-4 py-2 rounded-full mb-4"><i class="fas fa-chalkboard-teacher text-primary-600"></i><span class="text-primary-700 font-semibold text-sm">Tim Pengajar</span></div>
+                <h2 class="text-3xl md:text-4xl font-bold text-primary-700 mb-4">Guru-Guru <span class="text-accent-500">Terbaik</span> Kami</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Didukung oleh tim pengajar profesional lulusan perguruan tinggi terbaik dengan pengalaman mengajar yang mumpuni</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="group text-center">
+                    <div class="relative mb-6 mx-auto w-48 h-48">
+                        <div class="absolute inset-0 bg-gradient-to-br from-primary-400 to-primary-600 rounded-full transform group-hover:scale-105 transition"></div>
+                        <div class="absolute inset-2 rounded-full overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&h=200&fit=crop&crop=face&q=80" alt="Budi Santoso - Guru Matematika" class="w-full h-full object-cover">
+                        </div>
+                        <div class="absolute -bottom-2 -right-2 w-14 h-14 bg-accent-400 rounded-full flex items-center justify-center shadow-lg"><i class="fas fa-calculator text-primary-700 text-xl"></i></div>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary-700 mb-1">Budi Santoso, M.Pd</h3>
+                    <p class="text-accent-500 font-medium mb-2">Matematika</p>
+                    <p class="text-gray-500 text-sm">Lulusan ITB • 10 tahun mengajar</p>
+                </div>
+                <div class="group text-center">
+                    <div class="relative mb-6 mx-auto w-48 h-48">
+                        <div class="absolute inset-0 bg-gradient-to-br from-purple-400 to-pink-500 rounded-full transform group-hover:scale-105 transition"></div>
+                        <div class="absolute inset-2 rounded-full overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1580894732444-8ecded7900cd?w=200&h=200&fit=crop&crop=face&q=80" alt="Dewi Kartika - Guru Fisika dan Kimia" class="w-full h-full object-cover">
+                        </div>
+                        <div class="absolute -bottom-2 -right-2 w-14 h-14 bg-accent-400 rounded-full flex items-center justify-center shadow-lg"><i class="fas fa-flask text-primary-700 text-xl"></i></div>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary-700 mb-1">Dewi Kartika, S.Si</h3>
+                    <p class="text-accent-500 font-medium mb-2">Fisika & Kimia</p>
+                    <p class="text-gray-500 text-sm">Lulusan UI • 8 tahun mengajar</p>
+                </div>
+                <div class="group text-center">
+                    <div class="relative mb-6 mx-auto w-48 h-48">
+                        <div class="absolute inset-0 bg-gradient-to-br from-green-400 to-emerald-500 rounded-full transform group-hover:scale-105 transition"></div>
+                        <div class="absolute inset-2 rounded-full overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&h=200&fit=crop&crop=face&q=80" alt="Ahmad Rizal - Guru Bahasa Indonesia" class="w-full h-full object-cover">
+                        </div>
+                        <div class="absolute -bottom-2 -right-2 w-14 h-14 bg-accent-400 rounded-full flex items-center justify-center shadow-lg"><i class="fas fa-book text-primary-700 text-xl"></i></div>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary-700 mb-1">Ahmad Rizal, M.Hum</h3>
+                    <p class="text-accent-500 font-medium mb-2">Bahasa Indonesia</p>
+                    <p class="text-gray-500 text-sm">Lulusan UGM • 7 tahun mengajar</p>
+                </div>
+                <div class="group text-center">
+                    <div class="relative mb-6 mx-auto w-48 h-48">
+                        <div class="absolute inset-0 bg-gradient-to-br from-blue-400 to-cyan-500 rounded-full transform group-hover:scale-105 transition"></div>
+                        <div class="absolute inset-2 rounded-full overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&h=200&fit=crop&crop=face&q=80" alt="Jessica Wang - Guru Bahasa Inggris" class="w-full h-full object-cover">
+                        </div>
+                        <div class="absolute -bottom-2 -right-2 w-14 h-14 bg-accent-400 rounded-full flex items-center justify-center shadow-lg"><i class="fas fa-globe text-primary-700 text-xl"></i></div>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary-700 mb-1">Jessica Wang, M.A</h3>
+                    <p class="text-accent-500 font-medium mb-2">Bahasa Inggris</p>
+                    <p class="text-gray-500 text-sm">Lulusan UNPAD • 6 tahun mengajar</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-primary-700 via-primary-600 to-primary-800 relative overflow-hidden">
+        <div class="absolute inset-0"><div class="absolute -top-40 -right-40 w-96 h-96 bg-accent-400/20 rounded-full blur-3xl"></div><div class="absolute -bottom-40 -left-40 w-96 h-96 bg-primary-400/30 rounded-full blur-3xl"></div></div>
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <h2 class="text-3xl md:text-5xl font-bold text-white mb-6">Siap Meraih <span class="text-accent-400">Prestasi Terbaik?</span></h2>
+            <p class="text-xl text-white/80 mb-10">Daftarkan diri Anda sekarang dan rasakan perbedaannya! Konsultasi gratis untuk menentukan program yang tepat.</p>
+            <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20mendaftar%20dan%20konsultasi%20gratis" target="_blank" class="inline-flex items-center space-x-3 bg-whatsapp hover:bg-green-600 text-white px-10 py-5 rounded-full font-bold text-xl transition transform hover:scale-105 shadow-2xl animate-pulse-slow">
+                <i class="fab fa-whatsapp text-3xl"></i><span>Daftar via WhatsApp</span>
+            </a>
+            <p class="text-white/60 mt-6 text-sm"><i class="fas fa-phone-alt mr-2"></i>Atau hubungi: 0812-3456-7890</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary-800 text-white pt-16 pb-8">
+        <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-12">
+            <div class="grid md:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4"><div class="w-10 h-10 bg-gradient-to-br from-accent-400 to-accent-500 rounded-xl flex items-center justify-center"><i class="fas fa-graduation-cap text-primary-700"></i></div><span class="text-xl font-bold">Bimbel<span class="text-accent-400">Cerdas</span></span></div>
+                    <p class="text-white/70 mb-4">Mencetak generasi berprestasi sejak 2010. Bersama kami, raih masa depan gemilang!</p>
+                    <div class="flex space-x-4"><a href="#" class="w-10 h-10 bg-white/10 hover:bg-accent-400 rounded-full flex items-center justify-center transition"><i class="fab fa-facebook-f"></i></a><a href="#" class="w-10 h-10 bg-white/10 hover:bg-accent-400 rounded-full flex items-center justify-center transition"><i class="fab fa-instagram"></i></a><a href="#" class="w-10 h-10 bg-white/10 hover:bg-accent-400 rounded-full flex items-center justify-center transition"><i class="fab fa-youtube"></i></a><a href="#" class="w-10 h-10 bg-white/10 hover:bg-accent-400 rounded-full flex items-center justify-center transition"><i class="fab fa-tiktok"></i></a></div>
+                </div>
+                <div><h4 class="font-bold text-lg mb-4">Program</h4><ul class="space-y-2"><li><a href="#programs" class="text-white/70 hover:text-accent-400 transition">Bimbel SD</a></li><li><a href="#programs" class="text-white/70 hover:text-accent-400 transition">Bimbel SMP</a></li><li><a href="#programs" class="text-white/70 hover:text-accent-400 transition">Bimbel SMA</a></li><li><a href="#" class="text-white/70 hover:text-accent-400 transition">Kelas Online</a></li></ul></div>
+                <div><h4 class="font-bold text-lg mb-4">Layanan</h4><ul class="space-y-2"><li><a href="#" class="text-white/70 hover:text-accent-400 transition">Tryout Online</a></li><li><a href="#" class="text-white/70 hover:text-accent-400 transition">Les Privat</a></li><li><a href="#" class="text-white/70 hover:text-accent-400 transition">Konseling</a></li><li><a href="#" class="text-white/70 hover:text-accent-400 transition">E-Learning</a></li></ul></div>
+                <div><h4 class="font-bold text-lg mb-4">Kontak</h4><ul class="space-y-3"><li class="flex items-start space-x-3"><i class="fas fa-map-marker-alt text-accent-400 mt-1"></i><span class="text-white/70">Jl. Pendidikan No. 123, Jakarta Selatan</span></li><li class="flex items-center space-x-3"><i class="fas fa-phone-alt text-accent-400"></i><span class="text-white/70">0812-3456-7890</span></li><li class="flex items-center space-x-3"><i class="fas fa-envelope text-accent-400"></i><span class="text-white/70">info@bimbelcerdas.id</span></li></ul></div>
+            </div>
+            <div class="border-t border-white/10 pt-8 text-center text-white/50"><p>&copy; 2024 Bimbel Cerdas Indonesia. All rights reserved.</p></div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/6281234567890" target="_blank" id="wa-float" class="fixed bottom-6 right-6 w-16 h-16 bg-whatsapp hover:bg-green-600 rounded-full flex items-center justify-center shadow-2xl transition transform hover:scale-110 z-50 animate-bounce-slow">
+        <i class="fab fa-whatsapp text-white text-3xl"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
